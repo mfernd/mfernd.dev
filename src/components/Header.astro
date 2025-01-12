@@ -1,0 +1,50 @@
+---
+import ThemeIcon from "./ThemeIcon.astro";
+---
+
+<header>
+  <nav class="navbar">
+    <div class="navbar__title">
+      <a href="/">mfernd's website</a>
+    </div>
+    <div class="navbar__menu">
+      <a href="/">Works</a>
+      <a href="/">About</a>
+      <ThemeIcon />
+    </div>
+  </nav>
+</header>
+
+<style>
+  nav.navbar {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    font-weight: bold;
+  }
+
+  @media screen and (max-width: 375px) {
+    nav.navbar {
+      flex-direction: column;
+      gap: 1rem 0;
+    }
+  }
+
+  .navbar__title {
+    flex: 1;
+  }
+
+  .navbar__title a {
+    font-size: 1.2rem;
+    color: #000;
+    text-decoration: none;
+  }
+
+  .navbar__menu {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: end;
+    gap: 0 1rem;
+  }
+</style>
