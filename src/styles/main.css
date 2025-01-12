@@ -1,0 +1,10 @@
+:root {
+  --body: "Josefin Sans", sans-serif;
+}
+
+body {
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: justify;
+  font-family: var(--body);
+}
