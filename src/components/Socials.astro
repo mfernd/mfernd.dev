@@ -1,0 +1,49 @@
+---
+import { Icon } from "astro-icon/components";
+
+const links = [
+  {
+    link: "https://github.com/mfernd",
+    label: "github.com/mfernd",
+    icon: "mdi:github",
+  },
+  {
+    link: "mailto:contact@mfern.dev",
+    label: "contact@mfern.dev",
+    icon: "mdi:mailbox",
+  },
+];
+---
+
+<ul class="socials">
+  {
+    links.map((item) => (
+      <li>
+        <a href={item.link} target="_blank">
+          <Icon name={item.icon} size={26} />
+          <span>{item.label}</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  ul.socials {
+    list-style: none;
+    margin: 1.5rem 0;
+    padding: 0;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 1rem 1.5rem;
+  }
+
+  .socials a {
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 0 0.2rem;
+  }
+</style>

@@ -1,5 +1,5 @@
 :root {
-  --body: "Josefin Sans", sans-serif;
+  --main-font-family: "Josefin Sans", sans-serif;
 }
 
 * {
@@ -15,7 +15,7 @@ body {
   margin: 0 auto;
   padding: 1.25rem 1rem;
   text-align: justify;
-  font-family: var(--body);
+  font-family: var(--main-font-family);
   font-size: 16px;
   height: 100%;
   display: flex;
@@ -24,6 +24,21 @@ body {
 
 main {
   flex: 1;
+}
+
+main section {
+  margin-top: 2.4rem;
+}
+
+h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+.header__image {
+  margin: 20px 0 0 0;
+  text-align: center;
 }
 
 html.dark {

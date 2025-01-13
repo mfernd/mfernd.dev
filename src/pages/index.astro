@@ -1,6 +1,24 @@
 ---
+import Socials from "../components/Socials.astro";
 import Layout from "../layouts/Layout.astro";
-import { Icon } from "astro-icon/components";
 ---
 
-<Layout />
+<Layout>
+  <div class="header__image">
+    <img
+      width="275"
+      src="/space_uchu_penguin.webp"
+      alt="Space penguin illustration by irasutoya"
+    />
+  </div>
+  <h1>Welcome 👋</h1>
+  <section>
+    <h2>About</h2>
+    <p>Rustacean fanatic 🦀</p>
+    <p>I also like to do a bit of front dev and creating games as a hobby.</p>
+  </section>
+  <section>
+    <h2>Socials</h2>
+    <Socials />
+  </section>
+</Layout>
