@@ -3,7 +3,14 @@ import Layout from "../layouts/Layout.astro";
 import "../styles/main.css";
 ---
 
-<Layout>
-  <p>404 - Page does not exist.</p>
-  <a href="/">Return Home</a>
+<Layout pageTitle="Page not found">
+  <div class="header__image">
+    <img
+      width="300"
+      src="/404_page_not_found.webp"
+      alt="404 error illustration from irasutoya"
+      title="404 error illustration from irasutoya"
+    />
+  </div>
+  <h1>⬅️ <a href="/">Return Home</a></h1>
 </Layout>

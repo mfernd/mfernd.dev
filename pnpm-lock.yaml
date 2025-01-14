@@ -10,6 +10,9 @@ importers:
       "@astrojs/check":
         specifier: ^0.9.4
         version: 0.9.4(prettier-plugin-astro@0.14.1)(prettier@3.4.2)(typescript@5.7.3)
+      "@catppuccin/palette":
+        specifier: ^1.7.1
+        version: 1.7.1
       "@iconify-json/mdi":
         specifier: ^1.2.2
         version: 1.2.2
@@ -132,6 +135,12 @@ packages:
         integrity: sha512-L6mZmwFDK6Cjh1nRCLXpa6no13ZIioJDz7mdkzHv399pThrTa/k0nUlNaenOeh2kWu/iaOQYElEpKPUswUa9Vg==,
       }
     engines: { node: ">=6.9.0" }
+
+  "@catppuccin/palette@1.7.1":
+    resolution:
+      {
+        integrity: sha512-aRc1tbzrevOTV7nFTT9SRdF26w/MIwT4Jwt4fDMc9itRZUDXCuEDBLyz4TQMlqO9ZP8mf5Hu4Jr6D03NLFc6Gw==,
+      }
 
   "@emmetio/abbreviation@2.3.3":
     resolution:
@@ -3896,6 +3905,8 @@ snapshots:
     dependencies:
       "@babel/helper-string-parser": 7.25.9
       "@babel/helper-validator-identifier": 7.25.9
+
+  "@catppuccin/palette@1.7.1": {}
 
   "@emmetio/abbreviation@2.3.3":
     dependencies:

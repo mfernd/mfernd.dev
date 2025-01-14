@@ -1,5 +1,18 @@
+@import "@catppuccin/palette/css/catppuccin";
+
 :root {
   --main-font-family: "Josefin Sans", sans-serif;
+  /* light theme: latte */
+  --bg-color: var(--ctp-latte-base-hsl);
+  --text-color: var(--ctp-latte-text-hsl);
+  --link-color: var(--ctp-latte-blue-hsl);
+}
+
+.dark {
+  /* dark theme: macchiato */
+  --bg-color: var(--ctp-macchiato-base-hsl);
+  --text-color: var(--ctp-macchiato-text-hsl);
+  --link-color: var(--ctp-macchiato-blue-hsl);
 }
 
 * {
@@ -32,8 +45,8 @@ main section {
 
 h2 {
   text-decoration: underline;
-  text-decoration-thickness: 3px;
-  text-underline-offset: 3px;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 4px;
 }
 
 .header__image {
@@ -41,17 +54,31 @@ h2 {
   text-align: center;
 }
 
-html.dark {
-  background-color: #0d0950;
-  color: #fff;
+/* Theme */
+html {
+  background-color: hsl(var(--bg-color));
+  color: hsl(var(--text-color));
+}
+
+header a,
+header a:visited {
+  color: hsl(var(--text-color));
 }
 
 a,
 a:visited {
-  color: #000;
+  color: hsl(var(--link-color));
+  text-decoration: none;
 }
 
-.dark a,
-.dark a:visited {
-  color: #fff;
+a:hover {
+  color: hsl(var(--link-color));
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+small a:hover {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
 }
