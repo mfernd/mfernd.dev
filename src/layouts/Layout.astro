@@ -1,7 +1,9 @@
 ---
 import Header from "../components/Header.astro";
+import Metatags from "../components/Metatags.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/main.css";
+
 const { pageTitle } = Astro.props;
 const siteTitle = pageTitle
   ? `${pageTitle} - mfernd's website`
@@ -13,9 +15,10 @@ const siteTitle = pageTitle
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="https://fav.farm/🏖️" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="generator" content={Astro.generator} />
     <title>{siteTitle}</title>
+    <Metatags title={siteTitle} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
