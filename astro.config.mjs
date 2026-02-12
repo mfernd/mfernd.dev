@@ -4,6 +4,6 @@ import icon from "astro-icon";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://mfern.dev/",
+  site: "https://mfernd.dev/",
   integrations: [icon()],
 });
