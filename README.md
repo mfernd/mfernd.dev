@@ -1,1 +1,1 @@
-# mfern.dev, my website :)
+# my website :)
