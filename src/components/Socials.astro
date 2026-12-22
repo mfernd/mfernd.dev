@@ -16,16 +16,14 @@ const links = [
 ---
 
 <ul class="socials">
-  {
-    links.map((item) => (
-      <li>
-        <a href={item.link} target="_blank">
-          <Icon name={item.icon} size={26} />
-          <span>{item.label}</span>
-        </a>
-      </li>
-    ))
-  }
+  {links.map((item) => (
+    <li>
+      <a href={item.link} target="_blank">
+        <Icon name={item.icon} size={26} />
+        <span>{item.label}</span>
+      </a>
+    </li>
+  ))}
 </ul>
 
 <style>
